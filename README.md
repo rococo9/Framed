@@ -28,3 +28,4 @@ MediaPipe Tasks Vision and EfficientDet-Lite0: Apache 2.0. Presets are original.
 
 ## Test on your phone
 Not yet tested on a device: camera, flip, capture, sliders, presets, export, library, model download, offline launch.
+
